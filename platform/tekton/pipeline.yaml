@@ -1,0 +1,8 @@
+apiVersion: tekton.dev/v1
+kind: Pipeline
+metadata:
+  name: atlas-build-test
+  namespace: atlas-system
+spec:
+  description: Starter pipeline blueprint; bind tasks and workspace before use.
+  tasks: []

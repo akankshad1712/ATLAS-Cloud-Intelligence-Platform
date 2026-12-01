@@ -1,0 +1,11 @@
+groups:
+  - name: atlas-platform
+    rules:
+      - alert: AtlasApiUnavailable
+        expr: up{job="atlas-api"} == 0
+        for: 2m
+        labels:
+          severity: critical
+        annotations:
+          summary: "ATLAS API target is unavailable"
+          runbook_url: "docs/runbooks/api-unavailable.md"

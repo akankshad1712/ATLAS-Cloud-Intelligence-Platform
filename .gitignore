@@ -1,0 +1,23 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+*.tfstate
+*.tfstate.*
+.terraform/
+kubeconfig
+*.pem
+*.key
+.DS_Store
+
+# Test coverage files
+.coverage
+htmlcov/
+coverage.xml
+
+# Python package metadata
+*.egg-info/

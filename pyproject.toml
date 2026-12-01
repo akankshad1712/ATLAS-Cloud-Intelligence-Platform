@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "atlas-cloud-platform"
+version = "0.1.0"
+description = "ATLAS cloud platform engineering control-plane starter"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Akanksha Deshmukh", email = "akankshadeshmukh308@gmail.com"}]
+dependencies = ["fastapi>=0.110,<1.0", "uvicorn[standard]>=0.27,<1.0", "pydantic>=2.6,<3.0"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8,<9", "httpx>=0.27,<1.0", "ruff>=0.3", "mypy>=1.8"]
+
+[tool.setuptools]
+package-dir = {"" = "services/control-plane/src"}
+
+[tool.setuptools.packages.find]
+where = ["services/control-plane/src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["services/control-plane/src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

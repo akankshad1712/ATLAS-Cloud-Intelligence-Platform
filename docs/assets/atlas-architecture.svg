@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="560" viewBox="0 0 1200 560">
+<defs><linearGradient id="bg" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#101827"/><stop offset="1" stop-color="#172b45"/></linearGradient><linearGradient id="card" x1="0" x2="1"><stop stop-color="#1c3554"/><stop offset="1" stop-color="#254d69"/></linearGradient></defs>
+<rect width="1200" height="560" rx="28" fill="url(#bg)"/>
+<text x="55" y="65" fill="#f3f7fb" font-family="Arial" font-size="34" font-weight="bold">ATLAS · Cloud Intelligence &amp; Reliability Platform</text>
+<text x="55" y="98" fill="#a9c5dc" font-family="Arial" font-size="16">Self-service · Governance · Observability · Resilience</text>
+<g font-family="Arial" text-anchor="middle">
+<rect x="55" y="170" width="190" height="100" rx="16" fill="url(#card)" stroke="#57c7d4"/><text x="150" y="210" fill="#fff" font-size="20" font-weight="bold">Developer Portal</text><text x="150" y="238" fill="#c4d8e8" font-size="14">Self-service requests</text>
+<rect x="315" y="170" width="210" height="100" rx="16" fill="url(#card)" stroke="#57c7d4"/><text x="420" y="210" fill="#fff" font-size="20" font-weight="bold">Control Plane</text><text x="420" y="238" fill="#c4d8e8" font-size="14">API · Catalog · Audit</text>
+<rect x="595" y="145" width="230" height="150" rx="16" fill="url(#card)" stroke="#a78bfa"/><text x="710" y="190" fill="#fff" font-size="20" font-weight="bold">Workflow Engine</text><text x="710" y="220" fill="#c4d8e8" font-size="14">Terraform · Ansible</text><text x="710" y="245" fill="#c4d8e8" font-size="14">CI/CD · GitOps</text>
+<rect x="895" y="170" width="245" height="100" rx="16" fill="url(#card)" stroke="#57c7d4"/><text x="1017" y="210" fill="#fff" font-size="20" font-weight="bold">Cloud Runtime</text><text x="1017" y="238" fill="#c4d8e8" font-size="14">AWS · Kubernetes · OCP</text>
+<path d="M245 220 H315 M525 220 H595 M825 220 H895" stroke="#7dd3fc" stroke-width="3" fill="none"/>
+<g fill="#19334d" stroke="#4c7898">
+<rect x="70" y="370" width="235" height="105" rx="14"/><rect x="335" y="370" width="235" height="105" rx="14"/><rect x="600" y="370" width="235" height="105" rx="14"/><rect x="865" y="370" width="265" height="105" rx="14"/>
+</g>
+<g fill="#fff" font-size="18" font-weight="bold"><text x="187" y="410">Security &amp; Policy</text><text x="452" y="410">Observability &amp; SRE</text><text x="717" y="410">FinOps Intelligence</text><text x="997" y="410">Backup &amp; Recovery</text></g>
+<g fill="#c4d8e8" font-size="13"><text x="187" y="440">RBAC · Scanning · Guardrails</text><text x="452" y="440">Metrics · Logs · Traces</text><text x="717" y="440">Usage · Cost · Optimization</text><text x="997" y="440">Restore drills · RTO/RPO</text></g>
+<path d="M710 295 V330 H187 V370 M710 330 H452 V370 M710 330 H717 V370 M710 330 H997 V370" stroke="#8babc4" stroke-width="2" fill="none" stroke-dasharray="7 6"/>
+</g></svg>
