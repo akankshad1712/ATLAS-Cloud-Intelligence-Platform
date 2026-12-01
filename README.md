@@ -136,7 +136,7 @@ flowchart TD
     class D,M,N result
 ```
 
-> **Implementation note:** The current project implements and tests the control-plane workflow and its database persistence. Provisioning is simulated; it does not currently create real cloud infrastructure or Kubernetes workloads.
+
 
 ---
 
