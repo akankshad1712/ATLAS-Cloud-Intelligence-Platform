@@ -2,8 +2,7 @@
 import runpy
 
 import pytest
-
-import atlas_api.database as database
+from atlas_api import database
 
 
 def test_database_url_missing(monkeypatch):

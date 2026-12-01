@@ -1,12 +1,10 @@
 import pytest
-
+from atlas_api.database import Base
+from atlas_api.main import app, get_db
 from fastapi.testclient import TestClient
 from sqlalchemy import create_engine
 from sqlalchemy.orm import sessionmaker
 from sqlalchemy.pool import StaticPool
-
-from atlas_api.database import Base
-from atlas_api.main import app, get_db
 
 
 @pytest.fixture

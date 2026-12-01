@@ -18,7 +18,6 @@ from sqlalchemy.orm import Session
 from atlas_api.database import SessionLocal
 from atlas_api.models import DeploymentRequest as DeploymentRequestDB
 
-
 app = FastAPI(
     title="ATLAS Control Plane",
     version="0.1.0",

@@ -1,9 +1,9 @@
 
-from datetime import datetime, timezone
+from datetime import UTC, datetime
 from types import SimpleNamespace
 from uuid import uuid4
 
-import atlas_api.main as main
+from atlas_api import main
 from atlas_api.main import get_db
 
 
@@ -69,7 +69,7 @@ def make_record(status, environment="development"):
         memory_request="128Mi",
         owner_email="test@example.com",
         status=status,
-        created_at=datetime.now(timezone.utc),
+        created_at=datetime.now(UTC),
     )
 
 

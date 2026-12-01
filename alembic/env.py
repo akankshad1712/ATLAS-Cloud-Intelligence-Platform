@@ -1,12 +1,11 @@
 
 import sys
-from pathlib import Path
 from logging.config import fileConfig
+from pathlib import Path
 
-from alembic import context
 from dotenv import load_dotenv
 
-from sqlalchemy import pool
+from alembic import context
 
 # Add the control-plane source directory to Python's import path.
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
@@ -18,8 +17,8 @@ sys.path.insert(0, str(SOURCE_DIR))
 load_dotenv(PROJECT_ROOT / ".env")
 
 # Import database configuration and models.
-from atlas_api.database import Base, engine, DATABASE_URL
 from atlas_api import models  # noqa: F401
+from atlas_api.database import DATABASE_URL, Base, engine
 
 # Alembic configuration.
 config = context.config
